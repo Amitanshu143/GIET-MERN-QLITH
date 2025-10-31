@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Document</title>
+	<html lang="en">
+
+	<!--internal css-->
+	<style>
+	h2{
+		color: aqua;
+		font-size: 50px;
+	  }
+	</style>
+	<!--external css-->
+	<link rel="stylesheet" href="design.css">
+</head>
+<body>
+	<!-- there are four way we can apply the css property--> 
+	<!--1.inline css
+	    2.internal css
+	    3.external css
+	    4.import statement-->
+	
+	<!-- inline css-->
+	<h1 style="background-color: yellow;">this is heading</h1>
+	<h2>this is internal css</h2>
+	<p style="background-color: chartreuse">this is a paragraph</p>
+	
+
+	<!--selector-->
+	<!--1.simple selector
+		=>id selector
+		=>class name selector
+		=>tag name selector
+		=>group name sekector
+		=>universal selector
+
+	    2.combinator selector
+	    3.attribute selector
+	    4.pseudo class selector
+	    5.pseudo element selector -->
+
+	<div id="box">Amitanshu</div>
+	<p class="paragraph">this is a paragraph</p>
+
+	<h3>content</h3>
+	<b>this is bold</b>
+	<strong>this is strong</strong>
+	
+
+	<!--combinator selector
+		=>descdent selector
+		=>direct child selector(>)
+		=>adjacent sibling selector(+)
+		=>general sibling selector(~) -->
+
+	<div class="parent">
+			<p> direct child one</p>
+			<div class="child">
+				<p>indirect child</p>
+			</div>
+			</div>
+	<p>first sibling</p>
+	<p>second sinling</p>
+	<p>first sibling</p>
+	
+	<div class="learn-pseudo"></div><br>
+	<input type="text" placeholder="Name"><br>
+	<input type="text" placeholder="age">
+
+	<ul>
+		<li>first child</li>
+		<li>second child</li>
+		<li>third child</li>
+		<li>four child</li>
+	</ul>
+
+	<p id="paragraph">hi hello namaste</p>
+	
+
+	<!--pseudo element selector
+	=>first line
+	=>first letter
+	=>selection
+	=>before
+	=>after -->
+	<div class="padding">ygfyutfbhyrfbuihjhgfbcybcrf  yy rgfrygftv tyevf ygvffheyigfr67 rggabiyfikqvkyrbfh gyghgfurgfyrg rferufrfgyef gfdggfrkgrsfgigfvhgerbgrfh </div>
+<p id="block">this is block level element</p>
+<span class="inline">this is the inline element</span>
+
+<h1 id="non">this is heading</h1>
+<div class="container">
+<div class="item">item1</div>
+<div class="item">item2</div>
+<div class="item">item3</div>
+<div class="item">item4</div>
+<div class="item">item5</div>
+</div>
+</body>
+</html>

@@ -1,0 +1,98 @@
+@import url("design2.css");
+p{
+	background-color: blueviolet;
+  }
+
+#box{
+	width: 100px;
+	height: 100px;
+	background-color: blue;
+    }
+.paragraph{
+		background-color: brown;
+	   }
+
+h3,b,strong{
+	background-color: darkcyan;
+	}
+
+/**{
+	color: red;
+ }*/
+
+.parent p{
+	background-color: aqua;
+	}
+.parent>p{
+	background-color: blue;
+	}
+.parent + p{
+	color:green;
+	}
+.parent ~ p{
+	color: rgb(196,246,255);
+	}
+.learn-pseudo{
+	width:100px;
+	height:100px;
+	border:2px solid blue;
+	background-color: pink;
+	}
+.learn-pseudo:hover{
+	background-color: yellow;
+	}
+
+input:focus{
+	background-color: yellow;
+	}
+ul li:first-child{
+	background-color: aqua;
+	}
+ul li:last-child{
+	background-color:purple;
+	}
+ul li:nth-child(2){
+	background-color: yellow;
+	}
+ul li:nth-child(odd){
+	background-color:orange;
+	}
+
+
+div{
+	
+	
+   }
+
+#block{
+	background-color:brown;
+	display:inline-block;
+	width:500px;
+	}
+.inline{
+	background-color:pink;
+	display:block;
+	width:300px;
+	}
+#non{
+	/*display:none;*/
+	visibility:hidden;
+	}
+
+.container{
+	width:400px;
+	height:400px;
+	border:2px solid blue;
+	display:flex;
+	flex-direction:row;
+	gap:3px;
+	/*display:grid;*/
+	/*grid-template-column:100px 100px 100px;*/
+	/*grid-template-rows:100px 100px 100px 100px;*/
+	}
+.item{
+	width:100px;
+	height:100px;
+	border:1px solid black;
+	border-radius: 5px;
+	}

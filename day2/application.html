@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Application Form</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f5f5f5;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    form {
+      background: white;
+      padding: 25px 40px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+      width: 500px;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    label {
+      display: inline-block;
+      width: 150px;
+      margin-bottom: 10px;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="password"],
+    input[type="number"],
+    input[type="date"],
+    select {
+      padding: 5px;
+      width: 200px;
+      margin-bottom: 10px;
+    }
+
+    input[type="radio"],
+    input[type="checkbox"] {
+      margin-left: 10px;
+      margin-right: 5px;
+    }
+
+    .form-group {
+      margin-bottom: 15px;
+    }
+
+    .buttons {
+      text-align: center;
+      margin-top: 15px;
+    }
+
+    input[type="submit"],
+    input[type="reset"] {
+      padding: 8px 20px;
+      margin: 5px;
+      border: 1px solid #555;
+      background-color: #e7e7e7;
+      cursor: pointer;
+      border-radius: 4px;
+    }
+
+    input[type="submit"]:hover,
+    input[type="reset"]:hover {
+      background-color: #ccc;
+    }
+  </style>
+</head>
+<body>
+
+  <form>
+    <h2>Application Form</h2>
+
+    <div class="form-group">
+      <label for="fname">First Name:</label>
+      <input type="text" id="fname" name="fname">
+      <label for="lname" style="width:auto;">Last Name:</label>
+      <input type="text" id="lname" name="lname">
+    </div>
+
+    <div class="form-group">
+      <label for="dob">Date of birth:</label>
+      <input type="date" id="dob" name="dob">
+      <label for="age" style="width:auto;">Age:</label>
+      <input type="number" id="age" name="age" min="0">
+    </div>
+
+    <div class="form-group">
+      <label for="gender">Gender:</label>
+      <select id="gender" name="gender">
+        <option value="male">Male</option>
+        <option value="female">Female</option>
+        <option value="other">Other</option>
+      </select>
+      <label for="email" style="width:auto;">Email Address:</label>
+      <input type="email" id="email" name="email" placeholder="Enter email address">
+    </div>
+
+    <div class="form-group">
+      <label>Positions Available:</label>
+      <input type="radio" name="position" value="junior">Junior Developer
+      <input type="radio" name="position" value="mid">Mid-level Developer
+      <input type="radio" name="position" value="senior">Senior Developer
+    </div>
+
+    <div class="form-group">
+      <label>Programming Languages:</label>
+      <input type="checkbox" name="lang" value="java">Java
+      <input type="checkbox" name="lang" value="javascript">JavaScript
+      <input type="checkbox" name="lang" value="python">Python
+    </div>
+
+    <div class="form-group">
+      <label for="password">Password:</label>
+      <input type="password" id="password" name="password">
+      <label for="cpassword" style="width:auto;">Confirm Password:</label>
+      <input type="password" id="cpassword" name="cpassword">
+    </div>
+
+    <div class="buttons">
+      <input type="submit" value="Submit">
+      <input type="reset" value="Reset">
+    </div>
+  </form>
+
+</body>
+</html>

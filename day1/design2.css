@@ -1,0 +1,19 @@
+p[id='paragraph"]{
+	background-color:yellow;
+	}
+p::first-letter{
+	background-color:red
+	}
+p::first-line{
+	background-color:red;
+	}
+p::selection{
+	background-color:green;
+	}
+p::after{
+	content:"after the text";
+	}
+
+p::before{
+	content:"before the text";
+	}
